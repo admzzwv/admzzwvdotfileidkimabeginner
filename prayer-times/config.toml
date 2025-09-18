@@ -1,0 +1,18 @@
+[location]
+lat = 1.4799
+lon = 103.7643
+
+[prayer]
+method = "MuslimWorldLeague"
+madhab = "Shafi"
+fajr_mod = -71
+dohr_mod = +2
+asr_mod = +68
+maghrib_mod = +2
+isha_mod = +6
+
+[notification]
+notify_before = false
+urgency = "Critical"
+icon = "/usr/share/icons/mosque-svgrepo-com.png"
+interval = 20

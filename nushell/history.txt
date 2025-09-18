@@ -1,0 +1,538 @@
+sex
+neofetch
+exit
+bash
+exit
+oh-my-posh init nu
+su
+oh-my-posh init nu
+install.sh
+/home/ADM/Downloads/install.sh
+chmod +x /home/ADM/Downloads/install.sh
+/home/ADM/Downloads/install.sh
+oh-my-posh get shell
+source ~/.oh-my-posh.nu
+~/.oh-my-posh.nu
+ls ~/.oh-my-posh.nu
+export PATH=$PATH:/home/curtismchale/.local/bin
+/home/curtismchale/.local/bin
+ls /home/curtismchale/.local/bin
+ls /home/ADM/.local/bin
+oh-my-posh init nu
+echo $PATH
+echo $env.PATH
+.nurc
+export PATH="$PATH:"
+export PATH="$PATH:/home/ADM/.local/bin/oh-my-posh"
+oh-my-posh init nu
+yay oh-my-posh
+oh-my-posh init nu
+source ~/.oh-my-posh.nu
+ls ~/.oh-my-posh.nu
+nano ~/.oh-my-posh.nu
+xset dpms force off
+sudo pacman -S harfbuzz
+oh-my-posh
+oh-my-posh config
+xset dpms force off
+sudo pacman -S spotify
+yay -S spotify
+x
+xset dpms force off
+sudo pacman -S harfbuzz
+sudo pacman -Syu
+cava
+xset dpms force off
+neo
+neofetch
+ip addr
+ca
+cava
+test -d /sys/firmware/efi && echo UEFI || echo Legacy
+test -d /sys/firmware/efi ; echo UEFI || echo Legacy
+test -d /sys/firmware/efi ; echo UEFI | echo Legacy
+test -d /sys/firmware/efi ; echo UEFI
+test -d /sys/firmware/efi
+test -d /sys/firmware/efi ; echo
+test -d /sys/firmware/efi | echo
+echo test -d /sys/firmware/efi
+fuck me
+sudo pacman -S ytdlp
+sudo pacman -S yt-dlp
+man ytdlp
+man yt-dlp
+yt-dlp -h
+yt-dlp -t mp3
+yt-dlp -t mp3 URL 'https://www.youtube.com/playlist?list=PLkj3smV7myDfPOj7CI1MC_T0ODBknERtT&feature=shared'
+yt-dlp -t mp4 URL 'https://www.youtube.com/shorts/qbTmWYemf8c'
+sudo pacman -S vlc
+sudo pacman -Syu
+sudo pacman -S vlc
+vlc
+sudo cfdisk
+xset dpms force off
+whoami 
+WHOAMI
+whoami
+whoami | grep whoami | grep whoami | echo whoami
+xset dpms force off
+yt-dlp -t mp4 'https://youtube.com/shorts/LdAvPzJb8Rw?feature=shared'
+flatpak install /home/ADM/Downloads/com.usebottles.bottles.flatpakref
+xset dpms force off
+cron
+chronyq -d
+chrony
+cron
+crony
+cronyq
+xset dpms force off
+nnn
+xset dpms force off
+man yt-dlp
+xset dpms force off
+pipes.sh
+xset dpms force off
+polybar
+polybar mybar1
+polybar mybar1 
+polybar mybar2
+sudo pacman -S playerctl
+playerctl
+playerctl -l
+playerctl spotify
+playerctl -a
+playerctl status
+playerctl metadata
+chmod +x /home/ADM/Downloads/play.sh
+chmod +x /home/ADM/play.sh
+sudo pacman -S zscroll
+yay -S zscroll-git
+yay -S zscroll
+git clone https://github.com/noctuid/zscroll
+cd zscroll
+sudo python3 setup.py install
+pip install setuptools
+sudo pacman -S python3-setuptools
+sudo yay -S python3-setuptools
+sudo pacman -S python-setuptools
+sudo pacman -S pip
+ping 1.1.1.1
+sudo pacman -S pip
+sudo pacman -S python-setuptools
+sudo pacman -Syu python-setuptools
+sudo pacman -S python-setuptools
+sudo python3 setup.py install
+cd
+yay -S zscroll
+playerctl metadata xasam:title
+playerctl -a metadata xasam:title
+playerctl 
+playerctl -a
+playerctl -a metadata
+playerctl -a metadata xasam:title
+playerctl -a metadata 
+playerctl -a metadata | grep xesam:artist
+playerctl -a metadata | grep xesam:album
+playerctl -a metadata 
+sudo pacman -S dbus-python
+/home/ADM/play.sh
+yay -S zscroll
+sudo rm -rf /home/ADM/zscroll
+ncdu
+df
+ls /var/cache/pacman/pkg/ | less 
+sudo pacman -Sc 
+paccache -h
+yay -S zscroll
+x
+xset dpms force off
+ping 1.1.1.1
+xset dpms force off
+nano
+python test.py
+nano test.py
+python test.py
+nano test.py
+python test.py
+nano test.py
+python test.py
+nano test.py
+python test.py
+nano test.py
+python test.py
+nano test.py
+python test.py
+nano test.py
+python test.py
+pip install telegram
+sudo pacman -S python-pip
+python test.py
+nano
+sudo pacman -Syu python-pip
+pip install telegram
+pip install python-telegram
+sudo pacman python-telegram
+sudo pacman -S python-telegram
+sudo pacman -S python-telegram-bot
+yay -S python-telegram-bot
+python test.py
+x
+xset dpms force off
+mkdir slide
+cd slide
+git clone https://github.com/skontar/bash-slides
+sudo pacman -S highlight unclutter ImageMagick xorg-x11-utils fontawesome-fonts 
+sudo pacman -S highlight unclutter imagemagick
+./slides
+exit
+./slides
+./slide
+ls
+cd bash-slides
+./slide
+./slides
+./slides test
+zsh
+xset dpms force off
+chrony
+flatpak install /home/ADM/Downloads/org.onlyoffice.desktopeditors.flatpakref
+./slides
+cd bash-slides
+zsh
+cd slide
+cd bash-slides
+./slides
+nano /home/ADM/slide/bash-slides/slides
+thunar
+libinput --h
+libinput list-devices
+sudo libinput list-devices
+man libinput
+sudo libinput --disable-dwt
+sudo libinput disable-dwt
+xinput
+xinput list-props 10
+libinput Disable While Typing Enabled Default (347)
+libinput Disable While Typing Enabled Default (347):0
+libinput Disable While Typing Enabled Default (347):1
+libinput Disable While Typing Enabled Default (347): 1
+libinput Disable While Typing Enabled (346)
+libinput Disable While Typing Enabled (346) : 1
+libinput Disable While Typing Enabled (346) : 0
+xinput set-prop 12 346 0
+xinput set-prop 10 346 0
+xinput set-prop 10 323 0, 1, 0
+xinput list-props 10
+xinput set-prop 10 346 0
+xinput set-prop 10 323 0, 1, 0
+xinput list-props 10
+xinput set-prop 10 336 0, 1, 0
+xinput set-prop 10 336 1, 0, 0
+xinput set-prop 10 336 0, 1, 0
+xinput set-prop 10 337 0, 1, 0
+xinput set-prop 10 336 0, 1, 0
+xinput list-props
+xinput set-prop 10 346 0
+xinput set-prop 10 346 1
+libinput
+libinput list-devices
+sudo libinput list-devices
+xinput
+xinput set-prop 9 346 0
+xinput list-props 9
+xinput set-prop 9 321 0
+xinput set-prop 9 336 0, 1, 0
+xinput set-prop 9 321 0
+xinput set-prop 9 336 0, 1, 0
+nmcli dev wifi connect
+nmcli dev wifi list
+xinput set-prop 9 321 0
+xinput set-prop 9 336 0, 1, 0
+libinput
+libinput list-devices
+sudo libinput list-devices
+xinput list-props 9
+xinput list-props
+xinput list-devices
+xinput list-props
+xinput list-props 10
+xinput set-prop 10 336 0, 1, 0
+nmcli dev wifi connect smkie1072 password "makmalkomputer72"
+sudo nmcli dev wifi connect smkie1072 password 'makmalkomputer72'
+xset dpms force off
+xinput list-props
+xinput list-props 10
+xinput list-props 9
+xinput list-devices
+xinput list-device
+xinput list
+xinput list | grep "Touchpad"
+xinput list | grep "Touchpad" | grep "id"
+xinput list | grep "Touchpad" | grep "10"
+xinput list | grep "Touchpad" | grep "9"
+grep -q
+grep -q --help
+$(!!)
+sudo chmod +x touchmepls
+sudo chmod +x fingermepls
+fingermepls
+sudo chmod +x fingermepls
+fingermepls
+sudo chmod +x fingermepls.sh
+fingermepls.sh
+/.fingermepls
+/home/ADM/fingermepls
+nano /home/ADM/fingermepls
+xinput list | grep "Touchpad" | grep "10"
+xinput list | grep "Touchpad" | grep "9"
+nano /home/ADM/fingermepls
+/home/ADM/fingermepls
+nano /home/ADM/fingermepls
+/home/ADM/fingermepls
+nano /home/ADM/fingermepls
+/home/ADM/fingermepls
+xs
+xinput list-props 9
+xinput list-props 9 | grep "Disable While Typing" "Accel Profile Enabled"
+xinput list-props 9 | grep "Disable While Typing"
+xinput list-props 9 | grep "Disable While Typing" && "Accel Profile Enabled"
+xinput list-props 9 | grep "Disable While Typing && Accel Profile Enabled"
+xinput list-props 9 | grep -i -E "Disable While Typing | Accel Profile Enabled"
+xinput list-props 9 | grep -i -E "Disable While Typing | Accel Profile Enabled" | grep -v "Default"
+nano /home/ADM/fingermepls
+/home/ADM/fingermepls
+fingermepls
+chmod +x fingermepls
+fingermepls
+chmod +x /home/ADM/fingermepls
+fingermepls
+chmod +x fingermepls
+fingermepls
+nano /home/ADM/fingermepls
+play.sh
+bash fingermepls
+ls
+bash fingermepls
+xinput set-prop 9 336 0, 1, 0 && xinput set-prop 9 321 0
+xinput set-prop 9 336 0, 1, 0 ; xinput set-prop 9 321 0
+echo $PATH
+echo $env.PATH
+export PATH="$PATH:/home/ADM/fingermepls"
+PATH="$PATH:/home/ADM/fingermepls"
+ls /bin
+ls /bin/nu
+ls /usr/bin/nu
+ls /usr/bin/nu/
+ls /usr/bin/nu
+cd /usr/bin/nu
+cd /bin/nu
+cd /bin
+ls
+ls | grep "nu"
+cd nu
+cd /nu
+xinput list-props 9 | grep -i -E "Disable While Typing | Accel Profile Enabled"
+sudo xinput set-prop 9 337 0, 1, 0
+xinput list-props 9 | grep -i -E "Disable While Typing | Accel Profile Enabled"
+xset dpms force off
+bash fingermepls
+sudo xinput set-prop 9 337 0, 1, 0
+sudo xinput set-prop 9 336 0, 1, 0
+xset dpms force off
+bash fingermepls
+xinput set-prop 10 346 0 ; xinput set-prop 10 323 0, 1, 0
+bash fingermepls
+xinput set-prop 9 321 0 ; xinput set-prop 10 336 0, 1, 0
+bash fingermepls
+xinput set-prop 9 321 0 ; xinput set-prop 10 336 0, 1, 0
+xinput set-prop 10 346 0 ; xinput set-prop 10 336 0, 1, 0
+xinput set-prop 10 346 0 ; xinput set-prop 10 323 0, 1, 0
+bash fingermepls
+xinput set-prop 9 321 0 ; xinput set-prop 9 336 0, 1, 0
+bash fingermepls
+xinput set-prop 10 346 0 ; xinput set-prop 10 323 0, 1, 0
+bash fingermepls
+xinput set-prop 9 321 0 ; xinput set-prop 9 336 0, 1, 0
+xrandr
+xrandr --help
+xrandr --right-off --help
+xrandr --right-of --help
+xrandr --help --right-of
+xrandr
+xrandr --output HDMI-1 --auto --right-of eDP-1
+xrandr
+nmcli dev wifi connect D
+nmcli dev wifi list
+nmcli dev wifi connect D
+nmcli dev wifi list
+nmcli dev wifi connect D
+nmcli dev wifi connect redminote
+nmcli dev wifi connect D
+nmcli dev wifi list
+nmcli dev wifi connect D
+nmcli dev wifi list
+nmcli dev wifi connect blupbluppp
+nmcli dev wifi list
+nmcli dev wifi connect D
+bash fingermepls
+xinput set-prop 10 346 0 ; xinput set-prop 10 323 0, 1, 0
+bash fingermepls
+xinput set-prop 9 321 0 ; xinput set-prop 9 336 0, 1, 0
+xinput set-prop 10 346 0 ; xinput set-prop 10 323 0, 1, 0
+xinput list-props 9
+xinput set-prop 10 320 1.0
+xinput set-prop 10 346 0 ; xinput set-prop 10 323 0, 1, 0
+xinput list-props 9
+xinput set-prop 10 320 1.0
+xinput set-prop 10 320 0.0
+xinput set-prop 10 320 1.0
+nmcli dev wifi connect D
+nmcli dev wifi list
+nmcli dev wifi connect D
+xinput set-prop 10 320 1.0
+xinput set-prop 10 346 0 ; xinput set-prop 10 323 0, 1, 0
+xinput set-prop 10 320 1.0
+xinput set-prop 10 346 0 ; xinput set-prop 10 323 0, 1, 0
+xinput set-prop 10 320 1.0
+xinput set-prop 10 346 0 ; xinput set-prop 10 323 0, 1, 0
+sudo pacman -S xf86-input-synaptics
+synaptics
+cd /etc/X11
+ls
+cd /etc/X11/xorg.conf.d
+ls
+thunar
+sudo thunar
+man xf86-input-synaptics
+man synaptics
+nmcli dev wifi connect D
+xinput set-prop 10 346 0 ; xinput set-prop 10 323 0, 1, 0
+xinput list-props 9
+xinput set-prop 9 321 0 ; xinput set-prop 9 336 0, 1, 0
+xinput list-device
+libinput list-devices
+sudo libinput list-devices
+synclient
+synclient -l
+xinput list-device
+ls /etc/X11/xorg.conf.d/
+cd /etc/X11/xorg.conf.d/
+thunar
+cd
+synclient -l
+synclient | grep "accel"
+synclient | grep "acc"
+synclient | grep "Acc"
+synclient AccelFactor 1
+synclient AccelFactor=1
+synclient AccelFactor=1.5
+synclient AccelFactor=3
+synclient AccelFactor=1
+synclient MaxSpeed=3.5
+synclient MinSpeed=1
+synclient MinSpeed=0.5
+synclient MinSpeed=1
+synclient MaxSpeed=2.5
+synclient AccelFactor=1
+synclient MaxSpeed=1.5
+synclient MaxSpeed=1.75
+synclient MaxSpeed=2
+synclient AccelFactor=0
+synclient MaxSpeed=6
+synclient MinSpeed=2.5
+synclient MinSpeed=3.5
+synclient MinSpeed=3.75
+synclient MinSpeed=3.65
+synclient MinSpeed=3.55
+synclient 
+synclient | grep "Up"
+synclient | grep "Cir"
+synclient CircularScrolling=1
+synclient CircularScrolling=0
+synclient CircularScrolling=1
+synclient MinSpeed=3.65
+synclient MinSpeed=3.75
+synclient 
+synclient MinSpeed=5
+synclient MaxSpeed=5
+zsh
+nmcli dev wifi list
+nmcli dev wifi connect smkie1072 password "impianemas72"
+synclient 
+synclient AccelFactor=0
+synclient MinSpeed=5\
+synclient MinSpeed=5
+synclient MinSpeed=3.5
+synclient MinSpeed=3.75
+aur
+synclient MinSpeed=3.75
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+synclient AccelFactor=0
+xset dpms force off
+synclient MinSpeed=3.75
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+synclient AccelFactor=0
+pipes.sh
+synclient MinSpeed=3.75
+synclient AccelFactor=0
+nmcli dev wifi connect D
+nmcli dev wifi rescan
+nmcli dev wifi connect D
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+adb devices
+sudo pacman -S adb
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+nmcli dev wifi connect D
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+yay -S android-sdk-platform-tools
+adb devices
+adb
+yay -R android-sdk-platform-tools
+sudo pacman -S android-tools
+nmcli dev wifi connect D
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+nmcli dev wifi connect D
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+nmcli dev wifi connect D
+nmcli dev wifi off
+nmcli dev wifi radio off
+nmcli radio wifi off
+nmcli radio --help
+ping 1.1.1.1
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+lsblk
+mount sda /home/ADM/Desktop
+sudo mount sda /home/ADM/Desktop
+sudo mount sda1 /home/ADM/Desktop
+sudo mount /sda1 /home/ADM/Desktop
+sudo mount /dev/sda1 /home/ADM/Desktop
+lsblk
+sudo mount /dev/nmcblk0p1 /home/ADM/Pictures
+sudo mount /dev/mmcblk0p1 /home/ADM/Pictures
+sudo thu
+sudo mount /dev/mmcblk0p1 /mnt/sdcard
+sudo mount /dev/sda1 /mnt/usb
+sudo umount /dev/sda1
+sudo mount /dev/sda1 /mnt/usb
+lsblk
+sudo mount /dev/sdb1 /mnt/usb
+sudo umount /dev/sdb1
+sudo umount /dev/mmcblk0p1
+synclient AccelFactor=0
+synclient MinSpeed=3.75
+git -h
+cd git
